@@ -1,0 +1,27 @@
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0          # ChatOpenAI wrapper
+ 
+# ── LangGraph  (workflow engine + memory) ────────────────────
+langgraph>=0.2.0                  # StateGraph, ToolNode, MemorySaver
+ 
+# ── LLM Provider ─────────────────────────────────────────────
+openai>=1.40.0                    # GPT-4o-mini via OpenAI API
+ 
+# ── UI Framework ─────────────────────────────────────────────
+gradio>=4.40.0                    # Chat interface
+ 
+# ── HTTP / API calls ─────────────────────────────────────────
+requests>=2.31.0                  # Used in all external API tools
+ 
+# ── Standard library used (no install needed) ────────────────
+# os, json, math, datetime  →  built into Python
+ 
+# ─────────────────────────────────────────────────────────────
+# API KEYS REQUIRED (set as environment variables or in code):
+#
+#   OPENAI_API_KEY       → https://platform.openai.com/api-keys
+#   TAVILY_API_KEY       → https://app.tavily.com (free tier available)
+#   OPENWEATHER_API_KEY  → https://openweathermap.org/api (free tier)
+#   EXCHANGERATE_API_KEY → https://www.exchangerate-api.com (free tier)
+# ─────────────────────────────────────────────────────────────
